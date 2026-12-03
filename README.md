@@ -20,7 +20,7 @@
 - 🌍 Based in **Montenegro**
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/armanomerovic) or by [email](mailto:oarman93sk@gmail.com)
 
-### 🚀 Featured project
+### 🚀 Featured projects
 
 <table>
   <tr>
@@ -33,6 +33,17 @@
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/MCP-0891b2?style=flat-square" alt="MCP" />
         <img src="https://img.shields.io/badge/macOS%20·%20Windows%20·%20Linux-1c1917?style=flat-square" alt="Platforms" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/FlaShadowK/mailclean">✉️ mailclean</a></h3>
+      <p>A friendly terminal tool that finds the mail that keeps repeating (notifications, newsletters, alerts) in any IMAP mailbox, including Gmail, Outlook, iCloud and custom domains, and moves what you tick to Trash. One Python file, no dependencies.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/IMAP-0891b2?style=flat-square" alt="IMAP" />
+        <img src="https://img.shields.io/badge/Gmail%20·%20Outlook%20·%20iCloud-1c1917?style=flat-square" alt="Providers" />
       </p>
     </td>
   </tr>
